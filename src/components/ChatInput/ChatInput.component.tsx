@@ -52,7 +52,7 @@ const ChatInput = () => {
           onChange={handleChange}
           value={messageText}
           maxRows={4}
-          inputRef={(node: HTMLTextAreaElement) => (textareaRef = node)}
+          ref={(node: HTMLTextAreaElement) => (textareaRef = node)}
           autoFocus
         />
         <SlickButton
