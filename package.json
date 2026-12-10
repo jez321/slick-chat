@@ -19,7 +19,7 @@
     "@types/react-scroll": "^1.5.4",
     "@types/react-textarea-autosize": "^4.3.5",
     "@types/styled-components": "^5.0.1",
-    "firebase": "^7.13.2",
+    "firebase": "^13.5.0",
     "moment": "^2.24.0",
     "randomcolor": "^0.5.4",
     "react": "^16.13.1",
