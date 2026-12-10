@@ -9,5 +9,5 @@ export type Message = {
 };
 export interface RootState {
   app: AppState;
-  firebase: FirebaseReducer.Reducer<string, Message>;
+  firebase: FirebaseReducer.Reducer<Record<string, any>, Message>;
 }
